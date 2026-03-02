@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Create or Edit Expense";
+}
+
+@model ExpenseTracker.Models.Expense
+
+<div class="text-center">
+    <h1 class="display-4">Create or Edit Expense</h1>
+
+    <br />
+
+    <form>
+
+        <div class="form-group col-md-6 col">
+
+            <input hidden type="number" class="form-control" id="model.Id" asp-for="Id"/>
+
+            <label for="model.Description">Description</label>
+            <input type="text" class="form-control" id="model.Description" asp-for="Description" placeholder="Description"/>
+
+            <br />
+
+            <label for="model.Value">Value (PHP)</label>
+            <input type="number" class="form-control" id="model.Value" asp-for="Value" placeholder="0.00" />
+            <br />
+
+            <button type="submit" class="btn btn-primary align-content-md-start" asp-action="SaveChanges">Create</button>
+
+        </div>
+      @*   <div class="form-group col-md-6 col">
+            
+        </div>
+
+        <br />
+
+        <div class="form-group col-md-6 col">
+            <button type="submit" class="btn btn-primary align-content-md-start" asp-action="Expenses">Create</button>
+        </div> *@
+
+    </form>
+</div>
+

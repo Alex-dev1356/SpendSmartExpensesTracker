@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker", "ExpenseTracker.csproj", "{D1D56774-6DA6-41B9-8CA3-8DFCA93CC939}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1D56774-6DA6-41B9-8CA3-8DFCA93CC939}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1D56774-6DA6-41B9-8CA3-8DFCA93CC939}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1D56774-6DA6-41B9-8CA3-8DFCA93CC939}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1D56774-6DA6-41B9-8CA3-8DFCA93CC939}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A035DD48-57AD-426C-A9D2-D288B8D61A18}
+	EndGlobalSection
+EndGlobal
